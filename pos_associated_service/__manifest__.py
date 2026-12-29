@@ -19,6 +19,7 @@
         ],
     },
     "images": [
+        "static/description/banner.png",
         "static/description/screenshot_01.png",
         "static/description/screenshot_02.png",
         "static/description/screenshot_03.png",
